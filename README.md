@@ -232,6 +232,5 @@ npm run dev
 
 ---
 
-Sandwich is a desktop app, so there is no live demo. It is in development, and the screenshots above are the best look at it.
-
+No live demo. Sandwich is in development.
 Ari Shah · [Portfolio](https://www.ar13.dev/)
