@@ -232,5 +232,5 @@ npm run dev
 
 ---
 
-No live demo. Sandwich is in development.
+No live demo. Sandwich is still in development.
 Ari Shah · [Portfolio](https://www.ar13.dev/)
